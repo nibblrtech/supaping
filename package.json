@@ -1,0 +1,19 @@
+{
+  "name": "supaping",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "CRON_SCHEDULE='* * * * *' node index.js",
+    "ping": "RUN_ONCE=true node index.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.104.1",
+    "dotenv": "^17.4.2",
+    "node-cron": "^4.2.1"
+  }
+}
